@@ -1,0 +1,4 @@
+blink_rate,pupil_diameter,fixation_duration,saccade_length,reaction_time,sleep_hours,stress_score,fatigue_level
+18,3.2,220,15,0.8,7,3,0
+25,4.1,300,25,1.5,5,7,1
+30,4.8,420,35,2.0,3,9,2
