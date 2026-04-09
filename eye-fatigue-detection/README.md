@@ -68,7 +68,6 @@ Target Variable:
 
 ## Project Structure
 
-```text
 eye-fatigue-detection/
 │
 ├── app/
@@ -121,16 +120,13 @@ eye-fatigue-detection/
 
 Clone the repository:
 
-```bash
 git clone <your-repository-link>
 cd eye-fatigue-detection
-```
 
 Install dependencies:
 
-```bash
 pip install -r requirements.txt
-```
+
 
 ---
 
@@ -138,27 +134,22 @@ pip install -r requirements.txt
 
 Train the model:
 
-```bash
+
 python src/train_model.py
-```
+
 
 Run prediction script:
 
-```bash
 python src/predict.py
-```
+
 
 Generate visualizations:
 
-```bash
 python src/visualize.py
-```
 
 Run Streamlit dashboard:
 
-```bash
 streamlit run app/streamlit_app.py
-```
 
 ---
 

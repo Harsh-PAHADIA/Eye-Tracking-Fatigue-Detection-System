@@ -5,6 +5,7 @@ scikit-learn
 seaborn
 joblib
 streamlit
+plotly
 xgboost
 opencv-python
 mediapipe
